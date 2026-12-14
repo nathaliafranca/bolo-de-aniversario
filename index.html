@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bolo de Aniversário 🎂</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="tela"></canvas>
+
+<div id="topo" hidden>
+  <button id="btnEditar">✏️ personalizar</button>
+  <button id="btnCam">📷 câmera no fundo</button>
+  <button id="btnGravar">⏺ gravar</button>
+</div>
+<div id="gesto"></div>
+<div id="passos" hidden></div>
+<div id="toast"></div>
+
+<form id="config" hidden>
+  <h1>🎂 Monte o bolo</h1>
+  <div class="grade">
+    <label class="largo">pra quem é? <input name="nome" maxlength="16" placeholder="nome da aniversariante" autocomplete="off"></label>
+    <label>chamar de
+      <select name="chamado"><option value="querida">querida</option><option value="querido">querido</option><option value="nome">só o nome</option></select></label>
+    <label>idade <input name="idade" type="number" min="1" max="99" value="7"></label>
+    <label>velas
+      <select name="velas"><option value="velinhas">velinhas (uma por ano)</option><option value="numero">vela de número</option></select></label>
+    <label>andares
+      <select name="andares"><option value="1">1</option><option value="2">2</option><option value="3">3</option></select></label>
+    <label>sabor
+      <select name="sabor"><option value="chocolate">chocolate</option><option value="brigadeiro">brigadeiro</option><option value="morango">morango</option><option value="baunilha">baunilha</option><option value="redvelvet">red velvet</option><option value="limao">limão</option></select></label>
+    <label>cobertura
+      <select name="cobertura"><option value="rosa">rosa</option><option value="chocolate">chocolate</option><option value="branco">branca</option><option value="azul">azul</option><option value="lilas">lilás</option><option value="menta">verde menta</option></select></label>
+    <label>decoração
+      <select name="decoracao"><option value="granulado">granulado</option><option value="morangos">morangos</option><option value="confeitos">confeitos</option><option value="estrelinhas">estrelinhas</option></select></label>
+    <label class="largo">recado pro cartão <textarea name="msg" maxlength="160" rows="2" placeholder="que o seu dia seja tão doce quanto esse bolo!"></textarea></label>
+  </div>
+  <div class="botoes">
+    <button type="button" id="copiar" class="sec">🔗 copiar link pra mandar</button>
+    <button type="submit">🎂 montar o bolo</button>
+  </div>
+  <p class="priv">o link leva o nome e o recado escritos nele · a câmera e o microfone são processados só no aparelho</p>
+</form>
+
+<div id="video" hidden>
+  <div>
+    <h2>🎬 seu vídeo</h2>
+    <video controls playsinline></video>
+    <div class="botoes"><button class="sec">fechar</button><a class="btn">⬇️ baixar vídeo</a></div>
+  </div>
+</div>
+
+<div id="inicio">
+  <div>
+    <div class="icone">🎂</div>
+    <h1>Bolo de Aniversário</h1>
+    <p class="sub">monte, acenda e sopre as velinhas, com as mãos!</p>
+    <button>vamos lá!</button>
+    <p class="msg">vamos usar a câmera (e o microfone pra soprar) · 🔒 tudo fica só neste aparelho</p>
+  </div>
+</div>
+
+<script type="module" src="js/app.js"></script>
+</body>
+</html>
